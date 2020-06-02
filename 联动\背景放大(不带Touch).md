@@ -1,0 +1,30 @@
+# 使用方法
+
+```xml
+<RCoordinatorLayout>
+    <!--背景布局-->
+    <FrameLayout
+        app:layout_behavior="com.angcyo.behavior.linkage.LinkageScaleBehavior">
+    </FrameLayout>
+    <!--头部布局-->
+    <FrameLayout
+        app:layout_behavior="com.angcyo.behavior.linkage.LinkageHeaderBehavior">
+    </FrameLayout>
+    <!--悬停布局-->
+    <FrameLayout
+        app:layout_behavior="com.angcyo.behavior.linkage.LinkageStickyBehavior">
+    </FrameLayout>
+    <!--底部布局-->
+    <FrameLayout
+        app:layout_behavior="com.angcyo.behavior.linkage.LinkageFooterBehavior">
+    </FrameLayout>
+    <!--标题栏布局-->
+    <TitleBar
+        app:layout_behavior="com.angcyo.behavior.linkage.LinkageGradientTitleBehavior">
+    </TitleBar>
+    <!--阴影线布局-->
+    <TitleLine
+        app:layout_behavior="com.angcyo.behavior.linkage.LinkageTitleLineBehavior">
+    </TitleLine>
+</RCoordinatorLayout>
+```
