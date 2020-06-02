@@ -28,3 +28,5 @@
     </TitleLine>
 </RCoordinatorLayout>
 ```
+
+参考: https://github.com/angcyo/DslBehavior/wiki/%E8%83%8C%E6%99%AF%E6%94%BE%E5%A4%A7(%E4%B8%8D%E5%B8%A6Touch)
